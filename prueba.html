@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Urban Style</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playball&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos base con fondo blanco y letras negras */
+        body {
+            background-color: white;
+            color: black;
+            font-family: 'Playball', cursive;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Barra de navegación adaptada a tonos claros */
+        nav {
+            background-color: #f4f4f4;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        nav a {
+            color: black;
+            margin: 20px;
+            text-decoration: none;
+        }
+
+        /* Títulos y textos */
+        h1 {
+            text-align: center;
+        }
+
+        #inicio h1 {
+            font-size: 60px;
+        }
+
+        #productos h1 {
+            font-size: 50px;
+        }
+
+        h2 {
+            font-size: 40px;
+        }
+
+        /* Listas de los productos en Arial (ahora en color oscuro) */
+        ul {
+            font-family: Arial;
+            color: #333333;
+        }
+
+        /* Contenedores de productos (Flexbox) */
+        .flex-productos {
+            display: flex;
+            align-items: center;
+        }
+
+        .info-producto-izquierda {
+            margin-left: 20px;
+            margin-right: 60px;
+        }
+
+        .info-producto-derecha {
+            margin-left: 20px;
+        }
+
+        /* Secciones inferiores */
+        .seccion-inferior {
+            margin-top: 80px;
+        }
+
+        .texto-centrado {
+            text-align: center;
+        }
+
+        /* Estilos del Formulario de Clientes */
+        .formulario-contenedor {
+            max-width: 500px;
+            margin: 30px auto 80px auto;
+            padding: 25px;
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: Arial, sans-serif; /* Cambiado a Arial para mayor legibilidad en textos de entrada */
+        }
+
+        .form-grupo {
+            margin-bottom: 15px;
+        }
+
+        .form-grupo label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            color: #333333;
+        }
+
+        .form-grupo input, .form-grupo textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-grupo textarea {
+            resize: vertical;
+            height: 100px;
+        }
+
+        .btn-enviar {
+            background-color: black;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-enviar:hover {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contáctenos</a>
+        <a href="#registro">Registro</a>
+    </nav>
+
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio">
+        <h1>URBAN STYLE</h1>
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050" width="100%" height="350">
+    </section>
+
+    <!-- SECCIÓN PRODUCTOS -->
+    <section id="productos">
+        <h1>NUEVA COLECCIÓN</h1>
+
+        <!-- Camisetas -->
+        <h2>Camisetas</h2>
+        <div class="flex-productos">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" width="300">
+            <div class="info-producto-izquierda">
+                <h3>Camiseta Oversize Negra</h3>
+                <ul>
+                    <li>100% algodón</li>
+                    <li>Corte amplio</li>
+                    <li>Disponible S, M, L y XL</li>
+                    <li><strong>Precio: $55.000 COP</strong></li>
+                </ul>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27" width="300">
+            <div class="info-producto-derecha">
+                <h3>Camiseta Estampada Blanca</h3>
+                <ul>
+                    <li>Diseño urbano</li>
+                    <li>Tela premium</li>
+                    <li>Disponible S, M, L y XL</li>
+                    <li><strong>Precio: $60.000 COP</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Pantalones -->
+        <h2>Pantalones</h2>
+        <div class="flex-productos">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246" width="300">
+            <div class="info-producto-izquierda">
+                <h3>Jean Cargo Azul</h3>
+                <ul>
+                    <li>Bolsillos laterales</li>
+                    <li>Corte moderno</li>
+                    <li>Tallas 28 a 38</li>
+                    <li><strong>Precio: $95.000 COP</strong></li>
+                </ul>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f" width="300">
+            <div class="info-producto-derecha">
+                <h3>Pantalón Jogger Negro</h3>
+                <ul>
+                    <li>Estilo casual</li>
+                    <li>Resorte ajustable</li>
+                    <li>Tallas S a XL</li>
+                    <li><strong>Precio: $80.000 COP</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Chaquetas -->
+        <h2>Chaquetas</h2>
+        <div class="flex-productos">
+            <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234" width="300">
+            <div class="info-producto-izquierda">
+                <h3>Chaqueta Denim</h3>
+                <ul>
+                    <li>Jean clásico</li>
+                    <li>Botones metálicos</li>
+                    <li>Tallas S a XL</li>
+                    <li><strong>Precio: $120.000 COP</strong></li>
+                </ul>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5" width="300">
+            <div class="info-producto-derecha">
+                <h3>Chaqueta Bomber</h3>
+                <ul>
+                    <li>Diseño urbano</li>
+                    <li>Material resistente</li>
+                    <li>Tallas S a XL</li>
+                    <li><strong>Precio: $135.000 COP</strong></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN UBICACIÓN -->
+    <section id="ubicacion" class="seccion-inferior">
+        <h1>UBICACIÓN</h1>
+        <p class="texto-centrado">
+            Centro Comercial Plaza Fashion<br>
+            Bogotá, Colombia
+        </p>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="seccion-inferior">
+        <h1>CONTÁCTENOS</h1>
+        <p class="texto-centrado">WhatsApp: 300 123 4567</p>
+        <p class="texto-centrado">Correo: urbanstyle@gmail.com</p>
+        <p class="texto-centrado">Instagram: @urbanstyle</p>
+    </section>
+
+    <!-- SECCIÓN TOMA DE DATOS -->
+    <section id="registro" class="seccion-inferior">
+        <h1>REGÍSTRATE</h1>
+        
+        <div class="formulario-contenedor">
+            <form action="#" method="POST">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+                
+                <div class="form-grupo">
+                    <label for="telefono">Número de Celular / WhatsApp:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej. 300 123 4567" required>
+                </div>
+                
+                <div class="form-grupo">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="Ej. juan@correo.com" required>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="ciudad">Ciudad:</label>
+                    <input type="text" id="ciudad" name="ciudad" placeholder="Ej. Bogotá" required>
+                </div>
+                
+                <div class="form-grupo">
+                    <label for="mensaje">¿Qué producto te interesa? (Opcional):</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Déjanos tus dudas o el producto que quieres apartar..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn-enviar">Enviar Datos</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>
